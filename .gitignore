@@ -1,0 +1,7 @@
+# Never commit the paraf itself or any letters
+*.pdf
+*.png
+*.jpg
+_asli*/
+__pycache__/
+.DS_Store
